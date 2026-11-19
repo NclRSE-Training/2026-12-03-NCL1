@@ -11,8 +11,8 @@ humandate: "2026-12-03"
 humantime: "09:00 to 17:00"
 startdate: 2026-12-03
 enddate: 2026-12-03
-instructor: ["Dr Tiago Sousa Garcia","Dr Jonathan Elsey"]
-helper: ["Dr Antony Rose","Carol Booth"]
+instructor: ["Dr Tiago Sousa Garcia","Carol Booth"]
+helper: ["Dr Antony Rose"]
 email: ["training.researchcomputing@newcastle.ac.uk"]
 # Optional variables
 collaborative_notes: https://hackmd.io/@RSETeam/2026-12-03-NCL1/edit
